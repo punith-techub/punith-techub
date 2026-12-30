@@ -3,8 +3,8 @@
   <rect x="0.75" y="0.75" width="1198.5" height="262.5" rx="11.5" fill="none" stroke="#e4e4e7" stroke-width="1"/>
   <rect x="44" y="38" width="4" height="188" rx="2" fill="#b45309"/>
   <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="400" fill="#18181b">
-    <text x="76" y="64">I write cool code, then sip creatine,</text>
-    <text x="76" y="98">Stare at one bug and keep it <tspan fill="#b45309" font-style="italic">clean.</tspan></text>
+    <text x="76" y="64">I write cool code, then sip my chai,</text>
+    <text x="76" y="98">Stare at one bug and ask it <tspan fill="#b45309" font-style="italic">"why?"</tspan></text>
     <text x="76" y="132">One missing dot steals half my night,</text>
     <text x="76" y="166">Then bam &#x2014; it runs, and feels just right.</text>
     <text x="76" y="208">With bots and AI, I build things new,</text>
