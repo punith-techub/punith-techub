@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-dark.svg" alt="Punith — Golden matrix portrait. AI, Robotics, Systems." width="100%">
+  <img src="./assets/hero-dark.svg" alt="Punith — Golden matrix portrait. AI, DSA, Software." width="100%">
 </picture>
 
 <br/>
@@ -18,58 +18,6 @@
 
 ---
 
-## Things I Built (and Why)
-
-### [ARJUN](https://github.com/punith-techub/ARJUN)
-Typing code from bed felt a little too slow,
-So I told a Telegram bot: *"Bro, just go."*
-
-### [ASTRA-VISION](https://github.com/punith-techub/ASTRA-VISION)
-Eyes get tired watching borders all day,
-So I trained an AI to watch and say.
-
-### [astra-chronus](https://github.com/punith-techub/astra-chronus)
-A drone tried to sneak right past the sky,
-So I built a camera that predicts where it'll fly.
-
-### [AURA](https://github.com/punith-techub/AURA)
-Long messy replies are hard to read fast,
-So AURA sums it up and gives you the blast.
-
-### [Vector](https://github.com/punith-techub/Vector)
-Normal editors felt boring and flat,
-So I built my own home to code and chat.
-
-### [Accelerometer-Based-Motion-Control-Bot](https://github.com/punith-techub/Accelerometer-Based-Motion-Control-Bot)
-Buttons are cool, but tilting feels pro,
-Lean your phone left, and watch the wheels go.
-
-### [Human_Following-robot](https://github.com/punith-techub/Human_Following-robot)
-Friends sometimes walk away too quick,
-So I built a loyal bot with one red-tape trick.
-
-### [ARVR-Hub-BMSIT](https://github.com/punith-techub/ARVR-Hub-BMSIT)
-Our club had cool headsets, zero cool page,
-So I put the whole hub right on the web stage.
-
-### [arvr-event-1](https://github.com/punith-techub/arvr-event-1)
-A boring Google Form? Nah, not my style,
-So I built a 3D site to make sign-ups smile.
-
-### [Ai-Agent-course](https://github.com/punith-techub/Ai-Agent-course)
-One smart bot is nice, a team is way neat,
-Learned it right here, now agents do the heavy feat.
-
-### [SDAV_LABORATORY](https://github.com/punith-techub/SDAV_LABORATORY)
-Stats lab said *"plot charts and show the proof,"*
-Eight notebooks later, the graphs raised the roof.
-
-### [sdav-workshop](https://github.com/punith-techub/sdav-workshop)
-Data looks scary in giant raw rows,
-Turn it to charts and watch how clean it flows.
-
----
-
 ## Activity
 
 <picture>
@@ -77,6 +25,37 @@ Turn it to charts and watch how clean it flows.
   <source media="(prefers-color-scheme: light)" srcset="./assets/f22-light.svg">
   <img src="./assets/f22-dark.svg" alt="F-22 Raptor flying over Punith's 2026 contribution graph" width="100%">
 </picture>
+
+---
+
+## Things I Built (and Why)
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/punith-techub/ARJUN"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-arjun-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-arjun-light.svg"><img src="./assets/repo-arjun-dark.svg" alt="ARJUN" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/punith-techub/ASTRA-VISION"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-astra-v-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-astra-v-light.svg"><img src="./assets/repo-astra-v-dark.svg" alt="ASTRA-VISION" width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/punith-techub/astra-chronus"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-chronus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-chronus-light.svg"><img src="./assets/repo-chronus-dark.svg" alt="astra-chronus" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/punith-techub/AURA"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-aura-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-aura-light.svg"><img src="./assets/repo-aura-dark.svg" alt="AURA" width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/punith-techub/Vector"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-vector-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-vector-light.svg"><img src="./assets/repo-vector-dark.svg" alt="Vector" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/punith-techub/Accelerometer-Based-Motion-Control-Bot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-accel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-accel-light.svg"><img src="./assets/repo-accel-dark.svg" alt="Accelerometer-Based-Motion-Control-Bot" width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/punith-techub/Human_Following-robot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-follow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-follow-light.svg"><img src="./assets/repo-follow-dark.svg" alt="Human_Following-robot" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/punith-techub/ARVR-Hub-BMSIT"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-arvrhub-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-arvrhub-light.svg"><img src="./assets/repo-arvrhub-dark.svg" alt="ARVR-Hub-BMSIT" width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/punith-techub/arvr-event-1"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-arvr1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-arvr1-light.svg"><img src="./assets/repo-arvr1-dark.svg" alt="arvr-event-1" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/punith-techub/Ai-Agent-course"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-aiagent-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-aiagent-light.svg"><img src="./assets/repo-aiagent-dark.svg" alt="Ai-Agent-course" width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/punith-techub/SDAV_LABORATORY"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-sdavlab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-sdavlab-light.svg"><img src="./assets/repo-sdavlab-dark.svg" alt="SDAV_LABORATORY" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/punith-techub/sdav-workshop"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-sdavws-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-sdavws-light.svg"><img src="./assets/repo-sdavws-dark.svg" alt="sdav-workshop" width="100%"></picture></a></td>
+</tr>
+</table>
 
 ---
 
@@ -92,4 +71,4 @@ Turn it to charts and watch how clean it flows.
 
 <br/>
 
-<sub>AI &#x2022; Robotics &#x2022; Chai</sub>
+<sub>AI &#x2022; DSA &#x2022; Software &#x2022; Chai</sub>
