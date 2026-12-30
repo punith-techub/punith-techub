@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-dark.svg" alt="Punith — Golden matrix portrait. AI, DSA, Software." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=5">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=5">
+  <img src="./assets/hero-dark.svg?v=5" alt="Punith — Golden matrix portrait. AI, DSA, Software." width="100%">
 </picture>
 
 <br/>
@@ -11,9 +11,9 @@
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
-  <img src="./assets/about-dark.svg" alt="I write cool code, then sip my chai..." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg?v=5">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg?v=5">
+  <img src="./assets/about-dark.svg?v=5" alt="I write cool code, then sip my chai..." width="100%">
 </picture>
 
 ---
