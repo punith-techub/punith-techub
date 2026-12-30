@@ -13,7 +13,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
-  <img src="./assets/about-dark.svg" alt="I write cool code, then sip my chai..." width="100%">
+  <img src="./assets/about-dark.svg" alt="I write cool code, then sip creatine..." width="100%">
 </picture>
 
 ---
@@ -68,4 +68,4 @@
 
 <br/>
 
-<sub>AI &#x2022; DSA &#x2022; Software &#x2022; Chai</sub>
+<sub>AI &#x2022; DSA &#x2022; Software &#x2022; Creatine</sub>
