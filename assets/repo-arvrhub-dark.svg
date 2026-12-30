@@ -1,18 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 144" width="100%" height="100%" role="img" aria-label="ARVR-Hub-BMSIT">
-  <defs>
-    <radialGradient id="g" cx="0%" cy="0%" r="55%">
-      <stop offset="0%" stop-color="#e8a33d" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#e8a33d" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="590" height="144" rx="12" fill="#09090b"/>
-  <rect width="590" height="144" rx="12" fill="url(#g)"/>
-  <rect x="0.75" y="0.75" width="588.5" height="142.5" rx="11.5" fill="none" stroke="#27272a" stroke-width="1"/>
-  <rect x="0" y="24" width="3.5" height="96" rx="1.75" fill="#e8a33d"/>
-  <text x="28" y="34" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#e8a33d" letter-spacing="1.6">08</text>
-  <text x="562" y="48" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="18" fill="#e8a33d">&#x2197;</text>
-  <text x="28" y="62" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#fafaf9" letter-spacing="-0.015em">ARVR-Hub-BMSIT</text>
-  <line x1="28" y1="76" x2="562" y2="76" stroke="#27272a" stroke-width="1"/>
-  <text x="28" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17.5" fill="#d4d4d8">Our club had cool headsets, zero cool page,</text>
-  <text x="28" y="127" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17.5" font-weight="500" fill="#fafaf9">So I put the whole hub right on the web stage.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="100%" height="100%" role="img" aria-label="ARVR-Hub-BMSIT">
+  <rect width="1200" height="116" rx="10" fill="#09090b"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="114.5" rx="9.5" fill="none" stroke="#27272a" stroke-width="1"/>
+  <rect x="28" y="24" width="3.5" height="68" rx="1.75" fill="#e8a33d"/>
+  <text x="52" y="48" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="700" fill="#fafaf9" letter-spacing="-0.015em">ARVR-Hub-BMSIT</text>
+  <text x="1164" y="64" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="20" fill="#e8a33d">&#x2192;</text>
+  <text x="52" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20.5" fill="#e4e4e7">Our club had cool headsets, zero cool page, <tspan fill="#e8a33d" font-weight="500">So I put the whole hub right on the web stage.</tspan></text>
 </svg>
