@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-dark.svg" alt="Punith — AI, Robotics, Systems" width="100%">
+  <img src="./assets/hero-dark.svg" alt="Punith — Golden matrix portrait. AI, Robotics, Systems." width="100%">
 </picture>
 
 <br/>
@@ -10,13 +10,63 @@
 
 ---
 
-I write cool code, then sip my chai,
-Stare at one bug and ask it *"why?"*
-One missing dot steals half my night,
-Then bam — it runs, and feels just right.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
+  <img src="./assets/about-dark.svg" alt="I write cool code, then sip my chai..." width="100%">
+</picture>
 
-With bots and AI, I build things new,
-If it works on try one — I act like I knew.
+---
+
+## Things I Built (and Why)
+
+### [ARJUN](https://github.com/punith-techub/ARJUN)
+Typing code from bed felt a little too slow,
+So I told a Telegram bot: *"Bro, just go."*
+
+### [ASTRA-VISION](https://github.com/punith-techub/ASTRA-VISION)
+Eyes get tired watching borders all day,
+So I trained an AI to watch and say.
+
+### [astra-chronus](https://github.com/punith-techub/astra-chronus)
+A drone tried to sneak right past the sky,
+So I built a camera that predicts where it'll fly.
+
+### [AURA](https://github.com/punith-techub/AURA)
+Long messy replies are hard to read fast,
+So AURA sums it up and gives you the blast.
+
+### [Vector](https://github.com/punith-techub/Vector)
+Normal editors felt boring and flat,
+So I built my own home to code and chat.
+
+### [Accelerometer-Based-Motion-Control-Bot](https://github.com/punith-techub/Accelerometer-Based-Motion-Control-Bot)
+Buttons are cool, but tilting feels pro,
+Lean your phone left, and watch the wheels go.
+
+### [Human_Following-robot](https://github.com/punith-techub/Human_Following-robot)
+Friends sometimes walk away too quick,
+So I built a loyal bot with one red-tape trick.
+
+### [ARVR-Hub-BMSIT](https://github.com/punith-techub/ARVR-Hub-BMSIT)
+Our club had cool headsets, zero cool page,
+So I put the whole hub right on the web stage.
+
+### [arvr-event-1](https://github.com/punith-techub/arvr-event-1)
+A boring Google Form? Nah, not my style,
+So I built a 3D site to make sign-ups smile.
+
+### [Ai-Agent-course](https://github.com/punith-techub/Ai-Agent-course)
+One smart bot is nice, a team is way neat,
+Learned it right here, now agents do the heavy feat.
+
+### [SDAV_LABORATORY](https://github.com/punith-techub/SDAV_LABORATORY)
+Stats lab said *"plot charts and show the proof,"*
+Eight notebooks later, the graphs raised the roof.
+
+### [sdav-workshop](https://github.com/punith-techub/sdav-workshop)
+Data looks scary in giant raw rows,
+Turn it to charts and watch how clean it flows.
 
 ---
 
