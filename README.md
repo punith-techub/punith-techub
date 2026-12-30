@@ -68,4 +68,4 @@
 
 <br/>
 
-<sub>AI &#x2022; DSA &#x2022; Software &#x2022; Creatine &#x2022; Kannadiga</sub>
+<sub>AI &#x2022; DSA &#x2022; Software &#x2022; Kannadiga</sub>
