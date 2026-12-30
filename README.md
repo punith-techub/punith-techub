@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/punith-techub/punith-techub/8f7b1d93dc0d25920598a4d64b18eef43e83ede3/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/punith-techub/punith-techub/8f7b1d93dc0d25920598a4d64b18eef43e83ede3/assets/hero-light.svg">
-  <img src="https://raw.githubusercontent.com/punith-techub/punith-techub/8f7b1d93dc0d25920598a4d64b18eef43e83ede3/assets/hero-dark.svg" alt="Punith — Golden matrix portrait. AI, DSA, Software." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/punith-techub/punith-techub/d1186ab0ebd9c9b7e3fe256b99564de0f0a1be90/assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/punith-techub/punith-techub/d1186ab0ebd9c9b7e3fe256b99564de0f0a1be90/assets/hero-light.svg">
+  <img src="https://raw.githubusercontent.com/punith-techub/punith-techub/d1186ab0ebd9c9b7e3fe256b99564de0f0a1be90/assets/hero-dark.svg" alt="Punith — Golden matrix portrait. AI, DSA, Software." width="100%">
 </picture>
 
 <br/>
